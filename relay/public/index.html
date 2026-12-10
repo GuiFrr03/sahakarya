@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#4F46E5">
+  <title>Sahakarya · Devices</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="/icon.svg" alt="" width="28" height="28">
+      <span>Sahakarya</span>
+    </div>
+    <button id="logout" class="btn ghost small" hidden>Sign out</button>
+  </header>
+
+  <!-- Sign-in -->
+  <main id="login" class="center" hidden>
+    <div class="login-wrap">
+      <div class="login-hero">
+        <div class="login-mark"><img src="/icon.svg" alt="" width="64" height="64"></div>
+        <h1>Sahakarya</h1>
+        <p class="muted">Let your AI assistant use your phone and tablet.</p>
+      </div>
+      <form id="login-form" class="card login-card">
+        <label for="pw">Dashboard password</label>
+        <div class="pw-row">
+          <input id="pw" type="password" autocomplete="current-password" required>
+          <button type="button" id="pw-toggle" class="pw-toggle" aria-label="Show password">Show</button>
+        </div>
+        <label class="check"><input id="remember" type="checkbox"> Remember on this device</label>
+        <p id="login-error" class="error" role="alert" hidden></p>
+        <button class="btn primary wide" type="submit" id="login-btn">Sign in</button>
+      </form>
+      <p class="login-foot">Only you can sign in. Devices stay paired with their own keys.</p>
+    </div>
+  </main>
+
+  <!-- Dashboard -->
+  <main id="app" class="container" hidden>
+    <section class="section-head">
+      <div>
+        <h1>Devices</h1>
+        <p class="muted" id="summary">Loading…</p>
+      </div>
+      <button id="add-btn" class="btn primary">Add device</button>
+    </section>
+
+    <section id="live" class="live" aria-live="polite" aria-label="What the AI is doing now"></section>
+
+    <div id="devices" class="grid"></div>
+
+    <section class="section-head">
+      <div>
+        <h2>Activity</h2>
+        <p class="muted">Everything your AI did on your devices (last 7 days).</p>
+      </div>
+      <select id="filter" aria-label="Filter by device"><option value="">All devices</option></select>
+    </section>
+    <ol id="log" class="card activity"><li class="act-empty muted">No activity yet.</li></ol>
+    <p class="muted foot">Updates every few seconds while this page is open.</p>
+  </main>
+
+  <!-- Add / pair device -->
+  <dialog id="dlg">
+    <form id="dlg-form" method="dialog" class="dlg">
+      <h2 id="dlg-title">Add device</h2>
+      <div id="dlg-fields">
+        <label for="d-id">Device ID</label>
+        <input id="d-id" placeholder="phone or tablet" pattern="[a-z0-9][a-z0-9-]{0,23}" required>
+        <p class="hint">Short, lowercase. Your AI uses this name, e.g. “phone”, “tablet”.</p>
+        <label for="d-name">Display name</label>
+        <input id="d-name" placeholder="My phone">
+      </div>
+      <div id="dlg-result" hidden>
+        <p>Enter these in the <b>Sahakarya app</b> on that device:</p>
+        <div class="kv"><span>Device ID</span><code id="r-id"></code></div>
+        <div class="kv"><span>Device key</span><code id="r-key"></code></div>
+        <button type="button" id="copy-key" class="btn ghost small">Copy key</button>
+        <p class="hint">Keep the key private. Removing the device turns the key off.</p>
+      </div>
+      <p id="dlg-error" class="error" hidden></p>
+      <div class="dlg-actions">
+        <button type="button" id="dlg-cancel" class="btn ghost">Close</button>
+        <button type="submit" id="dlg-save" class="btn primary">Create</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="viewer" class="viewer">
+    <form method="dialog"><button class="btn ghost small close">Close</button></form>
+    <img id="viewer-img" alt="Screenshot">
+  </dialog>
+</body>
+</html>

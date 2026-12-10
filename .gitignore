@@ -1,0 +1,11 @@
+.netlify
+node_modules
+.gradle
+build
+local.properties
+*.apk
+android/app/sahakarya.keystore
+.env
+*.jks
+*.keystore
+*.keystore.b64

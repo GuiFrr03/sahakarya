@@ -1,0 +1,38 @@
+name: Bug report
+description: Something isn't working
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Please don't paste tokens, device keys, phone numbers or screenshots with personal data."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you or the AI try, and what went wrong?
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Ask the AI to open YouTube on the phone\n2. …"
+  - type: input
+    id: version
+    attributes:
+      label: Sahakarya version
+      placeholder: "0.6.0"
+  - type: input
+    id: android
+    attributes:
+      label: Android version and device type
+      placeholder: "Android 14, phone"
+  - type: dropdown
+    id: ai
+    attributes:
+      label: Which assistant?
+      options: [Claude, Gemini, ChatGPT, Other]
+  - type: dropdown
+    id: relay
+    attributes:
+      label: Relay host
+      options: [Netlify, Cloudflare Workers, Self-hosted / other]

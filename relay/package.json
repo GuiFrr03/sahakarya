@@ -1,0 +1,9 @@
+{
+  "name": "sahakarya-relay",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "latest",
+    "@netlify/functions": "latest"
+  }
+}

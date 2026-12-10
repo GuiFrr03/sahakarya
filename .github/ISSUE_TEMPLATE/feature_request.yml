@@ -1,0 +1,19 @@
+name: Feature request
+description: Suggest an idea or a new tool
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations: { required: true }
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: How should it work for the user? For new tools, what should the AI be able to do?
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety considerations
+      description: Could this let an AI do something the user wouldn't expect? How should the user stay in control?

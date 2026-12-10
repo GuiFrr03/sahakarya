@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="160" height="160" role="img" aria-label="Sahakarya logo: a glowing phone outline with a swipe-drawn S ending in a tap ripple">
+  <defs>
+    <linearGradient id="g" x1="37" y1="28" x2="71" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFC2A3"/><stop offset="0.5" stop-color="#D97757"/><stop offset="1" stop-color="#B8532F"/>
+    </linearGradient>
+    <filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect width="108" height="108" rx="26" fill="#12100E"/>
+  <path d="M47,28h14a10,10 0 0 1 10,10v32a10,10 0 0 1 -10,10h-14a10,10 0 0 1 -10,-10v-32a10,10 0 0 1 10,-10z" fill="none" stroke="#D97757" stroke-width="6" filter="url(#b)" opacity="0.8"/>
+  <path d="M47,28h14a10,10 0 0 1 10,10v32a10,10 0 0 1 -10,10h-14a10,10 0 0 1 -10,-10v-32a10,10 0 0 1 10,-10z" fill="none" stroke="url(#g)" stroke-width="3.4"/>
+  <path d="M61.5,45.5C58.5,41.5 46.5,41 46.5,48C46.5,54.5 61.5,52.5 61.5,59.5C61.5,64.5 55.5,65.5 51,64.5" fill="none" stroke="#FFE6D8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="47" cy="64.2" r="5.2" fill="none" stroke="#D97757" stroke-opacity="0.6" stroke-width="1.2"/>
+  <circle cx="47" cy="64.2" r="2.6" fill="#FFC2A3"/>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "versionCode": 8,
+  "version": "0.6.0",
+  "notes": [
+    "New Glow Frame app icon (with a themed icon for Android 13+)",
+    "Quick Settings tile: turn Sahakarya on/off next to Wi-Fi and Bluetooth",
+    "Works with any connected AI: Claude, Gemini and more, with one switch for all",
+    "Each AI gets its own glow colours and name (e.g. Gemini in Google colours)",
+    "Activity list shows which AI did what",
+    "New relay address (Cloudflare) set automatically",
+    "Fixes: YouTube check timing, taps no longer hit the status bar"
+  ],
+  "url": "https://github.com/OWNER/REPO/releases/download/latest/Sahakarya.apk"
+}

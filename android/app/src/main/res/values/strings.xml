@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_desc">Lets connected AI assistants (Claude, Gemini and others) see your screen and tap, swipe and type for you, only while Remote control is ON in the Sahakarya app. Commands come only from your own Sahakarya relay, and each device has its own private key.</string>
+</resources>

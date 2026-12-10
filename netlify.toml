@@ -1,0 +1,19 @@
+[build]
+  base = "relay"
+  publish = "public"
+  functions = "netlify/functions"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; img-src 'self' blob:; connect-src 'self'; style-src 'self'; script-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
+    Referrer-Policy = "no-referrer"
+    X-Content-Type-Options = "nosniff"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+# "Deploy to Netlify" button: asks new users for these secrets during setup.
+# Use long random values, e.g. `openssl rand -base64 32`.
+[template.environment]
+  SAHAKARYA_TOKEN = "Secret part of your MCP link (long random string)"
+  ADMIN_TOKEN = "Password for your relay dashboard (long random string)"
+  DEVICE_SECRET = "Used to make each device's key (long random string)"

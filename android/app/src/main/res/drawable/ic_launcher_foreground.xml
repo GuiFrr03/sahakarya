@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sahakarya "Glow Frame" logo: glowing phone outline + swipe-drawn M ending in a tap ripple. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- soft outer glow -->
+    <path android:fillColor="#00000000" android:strokeColor="#40D97757" android:strokeWidth="7"
+        android:pathData="M47,28h14a10,10 0 0 1 10,10v32a10,10 0 0 1 -10,10h-14a10,10 0 0 1 -10,-10v-32a10,10 0 0 1 10,-10z"/>
+    <!-- frame with peach to coral to burnt-orange gradient -->
+    <path android:fillColor="#00000000" android:strokeWidth="3.4"
+        android:pathData="M47,28h14a10,10 0 0 1 10,10v32a10,10 0 0 1 -10,10h-14a10,10 0 0 1 -10,-10v-32a10,10 0 0 1 10,-10z">
+        <aapt:attr name="android:strokeColor">
+            <gradient android:type="linear" android:startX="37" android:startY="28" android:endX="71" android:endY="80">
+                <item android:offset="0" android:color="#FFFFC2A3"/>
+                <item android:offset="0.5" android:color="#FFD97757"/>
+                <item android:offset="1" android:color="#FFB8532F"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- swipe-drawn S -->
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFE6D8" android:strokeWidth="4"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M61.5,45.5C58.5,41.5 46.5,41 46.5,48C46.5,54.5 61.5,52.5 61.5,59.5C61.5,64.5 55.5,65.5 51,64.5"/>
+    <!-- tap ripple -->
+    <path android:fillColor="#00000000" android:strokeColor="#99D97757" android:strokeWidth="1.2"
+        android:pathData="M47,59a5.2,5.2 0 1 1 0,10.4a5.2,5.2 0 1 1 0,-10.4z"/>
+    <path android:fillColor="#FFFFC2A3"
+        android:pathData="M47,61.6a2.6,2.6 0 1 1 0,5.2a2.6,2.6 0 1 1 0,-5.2z"/>
+</vector>
